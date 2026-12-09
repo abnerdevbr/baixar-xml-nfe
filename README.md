@@ -2,6 +2,12 @@
 
 Aplicativo desktop para ler chaves de acesso em uma planilha Excel, validar as chaves e baixar XML de NF-e pelo Portal Danfe.
 
+![Janela do aplicativo](Janela.png)
+
+## Baixar aplicativo
+
+[Baixar BaixarXML.exe — versão 1.0.0](https://github.com/abnerdevbr/baixar-xml-nfe/releases/download/1.0.0/BaixarXML.exe)
+
 ## Requisitos
 
 - Windows e Python 3.11 ou superior
